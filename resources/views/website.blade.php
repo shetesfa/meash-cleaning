@@ -182,7 +182,10 @@
 <!-- LocalBusiness Schema.org JSON-LD Structured Data for Google Search -->
 <script type="application/ld+json">
 {!! json_encode([
-  '@context' => 'https://schema.org',
+  // NOTE: the context key is built by concatenation on purpose — written
+  // literally, Blade compiles it as a directive and corrupts the JSON-LD
+  // (found live 2026-12-06). Do not "simplify" it back.
+  '@'.'context' => 'https://schema.org',
   '@type' => 'HomeAndConstructionBusiness',
   'name' => $companyName,
   'alternateName' => $companyNameAm,
@@ -192,6 +195,23 @@
   'telephone' => '+251' . ltrim($phone1, '0+'),
   'email' => $email,
   'priceRange' => 'ETB 60 - ETB 10000',
+  'description' => 'Premium commercial and deep cleaning in Addis Ababa, Ethiopia — hotels, restaurants, cafés, offices, banks, churches and cinemas. Floor cleaning 60 ETB/sqm, window and glass cleaning 70 ETB/sqm, upholstery and carpet care 350 ETB/seat, kitchen and dining sanitation 3,000 ETB/service, facilities cleaning 3,500 ETB/service, post-construction handover cleaning 4,500 ETB/service.',
+  'areaServed' => [
+    '@type' => 'City',
+    'name' => 'Addis Ababa'
+  ],
+  'hasOfferCatalog' => [
+    '@type' => 'OfferCatalog',
+    'name' => 'Cleaning Services',
+    'itemListElement' => [
+      ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Ceramic & Hardwood Floor Cleaning'], 'priceSpecification' => ['@type' => 'UnitPriceSpecification', 'price' => 60, 'priceCurrency' => 'ETB', 'unitText' => 'sqm']],
+      ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'High-Rise Window & Glass Cleaning'], 'priceSpecification' => ['@type' => 'UnitPriceSpecification', 'price' => 70, 'priceCurrency' => 'ETB', 'unitText' => 'sqm']],
+      ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Upholstery & Carpet Deep Care'], 'priceSpecification' => ['@type' => 'UnitPriceSpecification', 'price' => 350, 'priceCurrency' => 'ETB', 'unitText' => 'seat']],
+      ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Kitchen & Dining Sanitation'], 'priceSpecification' => ['@type' => 'UnitPriceSpecification', 'price' => 3000, 'priceCurrency' => 'ETB', 'unitText' => 'service']],
+      ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Deep & General Facilities Cleaning'], 'priceSpecification' => ['@type' => 'UnitPriceSpecification', 'price' => 3500, 'priceCurrency' => 'ETB', 'unitText' => 'service']],
+      ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Post-Construction Handover Cleaning'], 'priceSpecification' => ['@type' => 'UnitPriceSpecification', 'price' => 4500, 'priceCurrency' => 'ETB', 'unitText' => 'service']],
+    ]
+  ],
   'address' => [
     '@type' => 'PostalAddress',
     'streetAddress' => $addressEn,
@@ -213,6 +233,25 @@
     $facebookUrl,
     $instagramUrl,
   ]))
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+</script>
+
+<!-- FAQPage Schema.org JSON-LD — answers AI assistants and search quote
+     (GEO, added 2026-12-06). Same context-key concatenation as above. -->
+<script type="application/ld+json">
+{!! json_encode([
+  '@'.'context' => 'https://schema.org',
+  '@type' => 'FAQPage',
+  'mainEntity' => [
+    ['@type' => 'Question', 'name' => 'How much does floor cleaning cost in Addis Ababa?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Meash Cleaning charges 60 ETB per square metre for ceramic and hardwood floor cleaning in Addis Ababa, including deep tile and grout restoration with industrial rotary equipment. የወለል ጽዳት በካሬ ሜትር 60 ብር ነው።']],
+    ['@type' => 'Question', 'name' => 'How much is sofa and carpet cleaning?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Upholstery and carpet deep care is 350 ETB per seat — sofas, carpets, rugs and mattresses, steam cleaned without fabric damage. የሶፋ እና ምንጣፍ ጽዳት በአንድ ወንበር 350 ብር ነው።']],
+    ['@type' => 'Question', 'name' => 'Do you clean offices, hotels and restaurants?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes. Deep and general facilities cleaning for offices and institutions is 3,500 ETB per service. Kitchen and dining sanitation for hotels, cafés and restaurants is 3,000 ETB per service.']],
+    ['@type' => 'Question', 'name' => 'Do you do post-construction cleaning?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes — post-construction handover cleaning is 4,500 ETB per service: heavy debris clearing, cement stain removal and pre-handover finishing.']],
+    ['@type' => 'Question', 'name' => 'How much is window and glass cleaning?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'High-rise window and glass cleaning is 70 ETB per square metre, for multi-story buildings, showrooms and facades. የመስታወት ጽዳት በካሬ ሜትር 70 ብር ነው።']],
+    ['@type' => 'Question', 'name' => 'Where is Meash Cleaning located?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Ayat Square, Addis Ababa, Ethiopia. Meash Cleaning serves customers across Addis Ababa. አያት አደባባይ፣ አዲስ አበባ።']],
+    ['@type' => 'Question', 'name' => 'How do I book Meash Cleaning?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Book on the website meashcleaningsolution.com.et or call 0970075509 / 0998142190. Choose the service, date and place, and tell us the size — per square metre, per seat or per job.']],
+    ['@type' => 'Question', 'name' => 'How do I pay?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Cash, Telebirr or CBE. በጥሬ ገንዘብ፣ በቴሌብር ወይም በንግድ ባንክ (CBE)።']],
+  ]
 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
 </script>
 
@@ -2492,6 +2531,56 @@
        no approved reviews the whole #reviews section is hidden. -->
   <div id="dynamic-reviews-grid" class="grid md:grid-cols-3 gap-8">
   </div>
+  </div>
+</section>
+
+<!-- ================= FAQ SECTION (GEO, 2026-12-06) ================= -->
+<section id="faq" class="ms-sec py-16 md:py-24 bg-white dark:bg-slate-900 border-b border-navy/10">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10">
+      <div class="inline-flex items-center gap-2 text-teal-dark font-bold text-xs tracking-wider uppercase mb-3 bg-teal/10 px-3 py-1 rounded-full">
+        <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+        <span data-lang-block="am">ተደጋጋሚ ጥያቄዎች</span><span data-lang-block="en">FREQUENTLY ASKED QUESTIONS</span>
+      </div>
+      <h2 class="font-serif font-bold text-2xl sm:text-3xl text-navy dark:text-white leading-tight">
+        <span data-lang-block="am">ጥያቄ እና መልስ</span>
+        <span data-lang-block="en">Questions &amp; Answers</span>
+      </h2>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-5 text-left">
+      <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
+        <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">የወለል ጽዳት ዋጋ ስንት ነው?</span><span data-lang-block="en">How much does floor cleaning cost in Addis Ababa?</span></h3>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">ሜሽ የጽዳት አገልግሎት ለሴራሚክ እና ለእንጨት ወለል ጽዳት በካሬ ሜትር 60 ብር ያስከፍላል።</span><span data-lang-block="en">Meash Cleaning charges 60 ETB per square metre for ceramic and hardwood floor cleaning, including deep tile and grout restoration with industrial rotary equipment.</span></p>
+      </div>
+      <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
+        <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">የሶፋ እና ምንጣፍ ጽዳት ዋጋ ስንት ነው?</span><span data-lang-block="en">How much is sofa and carpet cleaning?</span></h3>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">የሶፋ፣ የምንጣፍ እና የፍራሽ ጥልቅ ጽዳት በአንድ ወንበር 350 ብር ነው።</span><span data-lang-block="en">Upholstery and carpet deep care is 350 ETB per seat — sofas, carpets, rugs and mattresses, steam cleaned without fabric damage.</span></p>
+      </div>
+      <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
+        <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">ቢሮ፣ ሆቴል እና ሬስቶራንት ታጸዳላችሁ?</span><span data-lang-block="en">Do you clean offices, hotels and restaurants?</span></h3>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">አዎ። ለቢሮ እና ለተቋማት አጠቃላይ ጽዳት በአንድ አገልግሎት 3,500 ብር፣ ለሆቴል፣ ካፌ እና ሬስቶራንት የወጥ ቤት ጽዳት 3,000 ብር ነው።</span><span data-lang-block="en">Yes. Deep and general facilities cleaning for offices and institutions is 3,500 ETB per service. Kitchen and dining sanitation for hotels, cafés and restaurants is 3,000 ETB per service.</span></p>
+      </div>
+      <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
+        <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">ከግንባታ በኋላ ጽዳት ታደርጋላችሁ?</span><span data-lang-block="en">Do you do post-construction cleaning?</span></h3>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">አዎ — ከግንባታ ማጠናቀቅ በኋላ የርክክብ ጽዳት በአንድ አገልግሎት 4,500 ብር ነው።</span><span data-lang-block="en">Yes — post-construction handover cleaning is 4,500 ETB per service: heavy debris clearing, cement stain removal and pre-handover finishing.</span></p>
+      </div>
+      <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
+        <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">የመስታወት ጽዳት ዋጋ ስንት ነው?</span><span data-lang-block="en">How much is window and glass cleaning?</span></h3>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">የፎቅ መስታወት እና የውጫዊ ገጽታ ጽዳት በካሬ ሜትር 70 ብር ነው።</span><span data-lang-block="en">High-rise window and glass cleaning is 70 ETB per square metre, for multi-story buildings, showrooms and facades.</span></p>
+      </div>
+      <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
+        <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">ሜሽ የት ይገኛል?</span><span data-lang-block="en">Where is Meash Cleaning located?</span></h3>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">አያት አደባባይ፣ አዲስ አበባ። በመላው አዲስ አበባ አገልግሎት እንሰጣለን።</span><span data-lang-block="en">Ayat Square, Addis Ababa, Ethiopia. We serve customers across Addis Ababa.</span></p>
+      </div>
+      <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
+        <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">እንዴት ቀጠሮ እይዛለሁ?</span><span data-lang-block="en">How do I book?</span></h3>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">በዚህ website ላይ ቀጠሮ ይያዙ ወይም 0970075509 / 0998142190 ይደውሉ።</span><span data-lang-block="en">Book on this website, or call 0970075509 / 0998142190. Choose the service, date and place, and tell us the size — per square metre, per seat or per job.</span></p>
+      </div>
+      <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
+        <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">ክፍያ እንዴት ነው?</span><span data-lang-block="en">How do I pay?</span></h3>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">በጥሬ ገንዘብ፣ በቴሌብር ወይም በንግድ ባንክ (CBE)።</span><span data-lang-block="en">Cash, Telebirr or CBE.</span></p>
+      </div>
+    </div>
   </div>
 </section>
 
