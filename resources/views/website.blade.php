@@ -198,13 +198,14 @@
   'telephone' => '+251' . ltrim($phone1, '0+'),
   'email' => $email,
   'priceRange' => 'ETB 60 - ETB 10000',
-  'description' => 'Meash Cleaning Solution is a cleaning company in Ayat, Addis Ababa, Ethiopia, providing cleaning services across Addis Ababa — Ayat, CMC, Summit, Megenagna and Bole. Commercial cleaning, deep cleaning, sofa cleaning, carpet cleaning and office cleaning for hotels, restaurants, cafés, offices, banks, churches and cinemas. Floor cleaning 60 ETB/sqm, window and glass cleaning 70 ETB/sqm, sofa and carpet cleaning 350 ETB/seat, kitchen and dining sanitation 3,000 ETB/service, facilities cleaning 3,500 ETB/service, post-construction handover cleaning 4,500 ETB/service.',
+  'description' => 'Meash Cleaning Solution is a cleaning company in Ayat, Addis Ababa, Ethiopia, providing cleaning services across Addis Ababa — Ayat, CMC, Summit, Megenagna, Bole, Koye Fiche and every part of Addis Ababa. Commercial cleaning, deep cleaning, sofa cleaning, carpet cleaning and office cleaning for hotels, restaurants, cafés, offices, banks, churches and cinemas. Floor cleaning 60 ETB/sqm, window and glass cleaning 70 ETB/sqm, sofa and carpet cleaning 350 ETB/seat, kitchen and dining sanitation 3,000 ETB/service, facilities cleaning 3,500 ETB/service, post-construction handover cleaning 4,500 ETB/service.',
   'areaServed' => [
     ['@type' => 'Place', 'name' => 'Ayat, Addis Ababa'],
     ['@type' => 'Place', 'name' => 'CMC, Addis Ababa'],
     ['@type' => 'Place', 'name' => 'Summit, Addis Ababa'],
     ['@type' => 'Place', 'name' => 'Megenagna, Addis Ababa'],
     ['@type' => 'Place', 'name' => 'Bole, Addis Ababa'],
+    ['@type' => 'Place', 'name' => 'Koye Fiche, Addis Ababa'],
     ['@type' => 'City', 'name' => 'Addis Ababa'],
   ],
   'hasOfferCatalog' => [
@@ -258,7 +259,7 @@
     ['@type' => 'Question', 'name' => 'Where is Meash Cleaning located?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Ayat Square, Addis Ababa, Ethiopia. Meash Cleaning serves customers across Addis Ababa. አያት አደባባይ፣ አዲስ አበባ።']],
     ['@type' => 'Question', 'name' => 'How do I book Meash Cleaning?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Book on the website meashcleaningsolution.com.et or call 0970075509 / 0998142190. Choose the service, date and place, and tell us the size — per square metre, per seat or per job.']],
     ['@type' => 'Question', 'name' => 'How do I pay?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Cash, Telebirr or CBE. በጥሬ ገንዘብ፣ በቴሌብር ወይም በንግድ ባንክ (CBE)።']],
-    ['@type' => 'Question', 'name' => 'Which areas do you serve in Addis Ababa?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Meash Cleaning Solution is based at Ayat Square and serves Ayat, CMC, Summit, Megenagna, Bole and customers across Addis Ababa, Ethiopia. አገልግሎታችን በአያት፣ ሲኤምሲ፣ ሰሚት፣ መገናኛ፣ ቦሌ እና በመላው አዲስ አበባ ይደርሳል።']],
+    ['@type' => 'Question', 'name' => 'Which areas do you serve in Addis Ababa?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Meash Cleaning Solution is based at Ayat Square and serves the whole of Addis Ababa, Ethiopia — Ayat, CMC, Summit, Megenagna, Bole, Koye Fiche, Piassa, Merkato, Sarbet, Lebu, Jemo, Goro, Kara, Yeka, Arat Kilo, Mexico, Gotera and Akaki Kaliti. አገልግሎታችን በመላው አዲስ አበባ ይደርሳል — አያት፣ ሲኤምሲ፣ ሰሚት፣ መገናኛ፣ ቦሌ፣ ኮዬ ፈጬ፣ ፒያሳ፣ መርካቶ፣ ሳር ቤት፣ ለቡ፣ ጀሞ፣ ጎሮ፣ ካራ፣ የካ፣ አራት ኪሎ፣ ሜክሲኮ፣ ጎተራ እና አቃቂ ቃሊቲ።']],
     ['@type' => 'Question', 'name' => 'Do you offer sofa cleaning and carpet cleaning in Addis Ababa?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes. Sofa cleaning and carpet cleaning in Addis Ababa is 350 ETB per seat, steam cleaned at your home or office without fabric damage. የሶፋ እና የምንጣፍ ጽዳት በአንድ ወንበር 350 ብር ነው።']],
     ['@type' => 'Question', 'name' => 'Is Meash a cleaning company in Ayat?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes — Meash Cleaning Solution (ሜሽ የጽዳት አገልግሎት) is a cleaning company based at Ayat Square, Addis Ababa, offering commercial cleaning, deep cleaning, office cleaning, sofa and carpet cleaning. Call 0970075509 to book.']],
   ]
@@ -2592,7 +2593,7 @@
       </div>
       <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
         <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">የትኞቹ አካባቢዎች ትደርሳላችሁ?</span><span data-lang-block="en">Which areas do you serve in Addis Ababa?</span></h3>
-        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">አገልግሎታችን በአያት፣ ሲኤምሲ፣ ሰሚት፣ መገናኛ፣ ቦሌ እና በመላው አዲስ አበባ ይደርሳል።</span><span data-lang-block="en">Based at Ayat Square, we serve Ayat, CMC, Summit, Megenagna, Bole and customers across Addis Ababa.</span></p>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">አገልግሎታችን በመላው አዲስ አበባ ይደርሳል — አያት፣ ሲኤምሲ፣ ሰሚት፣ መገናኛ፣ ቦሌ፣ ኮዬ ፈጬ፣ ፒያሳ፣ መርካቶ፣ ሳር ቤት፣ ለቡ፣ ጀሞ፣ ጎሮ፣ ካራ፣ የካ፣ አራት ኪሎ፣ ሜክሲኮ፣ ጎተራ እና አቃቂ ቃሊቲ።</span><span data-lang-block="en">Based at Ayat Square, we serve the whole of Addis Ababa — Ayat, CMC, Summit, Megenagna, Bole, Koye Fiche, Piassa, Merkato, Sarbet, Lebu, Jemo, Goro, Kara, Yeka, Arat Kilo, Mexico, Gotera and Akaki Kaliti.</span></p>
       </div>
       <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
         <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">የሶፋ እና የምንጣፍ ጽዳት በአዲስ አበባ አለ?</span><span data-lang-block="en">Do you offer sofa cleaning and carpet cleaning in Addis Ababa?</span></h3>
@@ -2610,12 +2611,12 @@
       <span data-lang-block="am">የአገልግሎት አካባቢዎች</span><span data-lang-block="en">SERVICE AREAS</span>
     </div>
     <h2 class="font-serif font-bold text-2xl sm:text-3xl text-navy dark:text-white leading-tight mb-4">
-      <span data-lang-block="am">በአያት፣ ሲኤምሲ፣ ሰሚት እና መገናኛ የጽዳት አገልግሎት</span>
-      <span data-lang-block="en">Cleaning services in Ayat, CMC, Summit, Megenagna &amp; across Addis Ababa</span>
+      <span data-lang-block="am">በመላው አዲስ አበባ የጽዳት አገልግሎት</span>
+      <span data-lang-block="en">Cleaning services across the whole of Addis Ababa</span>
     </h2>
     <p class="text-navy/70 dark:text-slate-300 text-sm max-w-2xl mx-auto mb-6">
       <span data-lang-block="am">ሜሽ የጽዳት አገልግሎት በአያት አደባባይ የሚገኝ የጽዳት ኩባንያ ነው። ለቤት፣ ለቢሮ፣ ለሆቴል እና ለሬስቶራንት ጥልቅ ጽዳት፣ የሶፋ እና የምንጣፍ ጽዳት፣ የቢሮ ጽዳት እና የንግድ ጽዳት በአዲስ አበባ ውስጥ እናቀርባለን።</span>
-      <span data-lang-block="en">Meash Cleaning Solution is a cleaning company in Ayat, Addis Ababa. We provide deep cleaning, commercial cleaning, office cleaning, sofa cleaning and carpet cleaning for homes, offices, hotels and restaurants across Addis Ababa — call 0970075509 to book.</span>
+      <span data-lang-block="en">Meash Cleaning Solution is a cleaning company in Ayat, Addis Ababa. We provide deep cleaning, commercial cleaning, office cleaning, sofa cleaning and carpet cleaning for homes, offices, hotels and restaurants in every part of Addis Ababa — Ayat, CMC, Summit, Megenagna, Bole, Koye Fiche, Piassa, Merkato, Sarbet, Lebu, Jemo, Goro, Kara, Yeka, Arat Kilo, Mexico, Gotera and Akaki Kaliti. Call 0970075509 to book.</span>
     </p>
     <div class="flex flex-wrap justify-center gap-2 text-xs font-bold text-navy dark:text-white">
       <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Ayat አያት</span>
@@ -2623,7 +2624,20 @@
       <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Summit ሰሚት</span>
       <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Megenagna መገናኛ</span>
       <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Bole ቦሌ</span>
-      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Addis Ababa አዲስ አበባ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Koye Fiche ኮዬ ፈጬ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Piassa ፒያሳ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Merkato መርካቶ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Sarbet ሳር ቤት</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Lebu ለቡ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Jemo ጀሞ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Goro ጎሮ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Kara ካራ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Yeka የካ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Arat Kilo አራት ኪሎ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Mexico ሜክሲኮ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Gotera ጎተራ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Akaki Kaliti አቃቂ ቃሊቲ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Whole Addis Ababa መላው አዲስ አበባ</span>
     </div>
   </div>
 </section>
