@@ -152,8 +152,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 <title>{{ $companyName }} | Best Commercial & Deep Cleaning in Addis Ababa | {{ $companyNameAm }}</title>
-<meta name="description" content="{{ $companyName }} ({{ $companyNameAm }}) — {{ $subtitleEn }}. {{ $sloganEn }} Call {{ $phone1 }} / {{ $phone2 }}">
-<meta name="keywords" content="Cleaning Services in Addis Ababa, Commercial Cleaning Addis Ababa, Hotel Cleaning Addis Ababa, Restaurant Sanitation, Office Cleaning Addis Ababa, Deep Cleaning Ethiopia, Meash Cleaning Solution, ሜሽ የጽዳት አገልግሎት, የቢሮ ጽዳት, የሆቴል ጽዳት, የወለል እጥበት, የሶፋ እጥበት">
+<meta name="description" content="{{ $companyName }} ({{ $companyNameAm }}) — cleaning company in Ayat, Addis Ababa: deep cleaning, sofa & carpet cleaning, office cleaning, floor & glass cleaning. Call {{ $phone1 }}">
+<meta name="keywords" content="Cleaning Services in Addis Ababa, Cleaning Company in Ayat, Commercial Cleaning Addis Ababa, Deep Cleaning Addis Ababa, Sofa Cleaning Addis Ababa, Carpet Cleaning Addis Ababa, Office Cleaning Addis Ababa, Hotel Cleaning Addis Ababa, Restaurant Sanitation, Cleaning CMC, Cleaning Summit, Cleaning Megenagna, Meash Cleaning Solution, ሜሽ የጽዳት አገልግሎት, የቢሮ ጽዳት, የሆቴል ጽዳት, የወለል እጥበት, የሶፋ እጥበት">
 <meta name="author" content="{{ $companyName }}">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="manifest" href="/manifest.json">
@@ -187,18 +187,25 @@
   // (found live 2026-12-06). Do not "simplify" it back.
   '@'.'context' => 'https://schema.org',
   '@type' => 'HomeAndConstructionBusiness',
+  '@id' => url('/') . '#business',
   'name' => $companyName,
-  'alternateName' => $companyNameAm,
+  'alternateName' => ['Meash Cleaning', $companyNameAm],
   'image' => url($logoSrc),
+  'logo' => url($logoSrc),
+  'hasMap' => 'https://www.google.com/maps/search/?api=1&query=Meash+Cleaning+Solution+Ayat+Square+Addis+Ababa',
   'slogan' => $sloganEn,
   'url' => url('/'),
   'telephone' => '+251' . ltrim($phone1, '0+'),
   'email' => $email,
   'priceRange' => 'ETB 60 - ETB 10000',
-  'description' => 'Premium commercial and deep cleaning in Addis Ababa, Ethiopia — hotels, restaurants, cafés, offices, banks, churches and cinemas. Floor cleaning 60 ETB/sqm, window and glass cleaning 70 ETB/sqm, upholstery and carpet care 350 ETB/seat, kitchen and dining sanitation 3,000 ETB/service, facilities cleaning 3,500 ETB/service, post-construction handover cleaning 4,500 ETB/service.',
+  'description' => 'Meash Cleaning Solution is a cleaning company in Ayat, Addis Ababa, Ethiopia, providing cleaning services across Addis Ababa — Ayat, CMC, Summit, Megenagna and Bole. Commercial cleaning, deep cleaning, sofa cleaning, carpet cleaning and office cleaning for hotels, restaurants, cafés, offices, banks, churches and cinemas. Floor cleaning 60 ETB/sqm, window and glass cleaning 70 ETB/sqm, sofa and carpet cleaning 350 ETB/seat, kitchen and dining sanitation 3,000 ETB/service, facilities cleaning 3,500 ETB/service, post-construction handover cleaning 4,500 ETB/service.',
   'areaServed' => [
-    '@type' => 'City',
-    'name' => 'Addis Ababa'
+    ['@type' => 'Place', 'name' => 'Ayat, Addis Ababa'],
+    ['@type' => 'Place', 'name' => 'CMC, Addis Ababa'],
+    ['@type' => 'Place', 'name' => 'Summit, Addis Ababa'],
+    ['@type' => 'Place', 'name' => 'Megenagna, Addis Ababa'],
+    ['@type' => 'Place', 'name' => 'Bole, Addis Ababa'],
+    ['@type' => 'City', 'name' => 'Addis Ababa'],
   ],
   'hasOfferCatalog' => [
     '@type' => 'OfferCatalog',
@@ -251,6 +258,9 @@
     ['@type' => 'Question', 'name' => 'Where is Meash Cleaning located?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Ayat Square, Addis Ababa, Ethiopia. Meash Cleaning serves customers across Addis Ababa. አያት አደባባይ፣ አዲስ አበባ።']],
     ['@type' => 'Question', 'name' => 'How do I book Meash Cleaning?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Book on the website meashcleaningsolution.com.et or call 0970075509 / 0998142190. Choose the service, date and place, and tell us the size — per square metre, per seat or per job.']],
     ['@type' => 'Question', 'name' => 'How do I pay?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Cash, Telebirr or CBE. በጥሬ ገንዘብ፣ በቴሌብር ወይም በንግድ ባንክ (CBE)።']],
+    ['@type' => 'Question', 'name' => 'Which areas do you serve in Addis Ababa?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Meash Cleaning Solution is based at Ayat Square and serves Ayat, CMC, Summit, Megenagna, Bole and customers across Addis Ababa, Ethiopia. አገልግሎታችን በአያት፣ ሲኤምሲ፣ ሰሚት፣ መገናኛ፣ ቦሌ እና በመላው አዲስ አበባ ይደርሳል።']],
+    ['@type' => 'Question', 'name' => 'Do you offer sofa cleaning and carpet cleaning in Addis Ababa?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes. Sofa cleaning and carpet cleaning in Addis Ababa is 350 ETB per seat, steam cleaned at your home or office without fabric damage. የሶፋ እና የምንጣፍ ጽዳት በአንድ ወንበር 350 ብር ነው።']],
+    ['@type' => 'Question', 'name' => 'Is Meash a cleaning company in Ayat?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes — Meash Cleaning Solution (ሜሽ የጽዳት አገልግሎት) is a cleaning company based at Ayat Square, Addis Ababa, offering commercial cleaning, deep cleaning, office cleaning, sofa and carpet cleaning. Call 0970075509 to book.']],
   ]
 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
 </script>
@@ -2580,6 +2590,40 @@
         <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">ክፍያ እንዴት ነው?</span><span data-lang-block="en">How do I pay?</span></h3>
         <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">በጥሬ ገንዘብ፣ በቴሌብር ወይም በንግድ ባንክ (CBE)።</span><span data-lang-block="en">Cash, Telebirr or CBE.</span></p>
       </div>
+      <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
+        <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">የትኞቹ አካባቢዎች ትደርሳላችሁ?</span><span data-lang-block="en">Which areas do you serve in Addis Ababa?</span></h3>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">አገልግሎታችን በአያት፣ ሲኤምሲ፣ ሰሚት፣ መገናኛ፣ ቦሌ እና በመላው አዲስ አበባ ይደርሳል።</span><span data-lang-block="en">Based at Ayat Square, we serve Ayat, CMC, Summit, Megenagna, Bole and customers across Addis Ababa.</span></p>
+      </div>
+      <div class="bg-[#F4F8FC] dark:bg-slate-800/60 rounded-2xl p-5 border border-navy/10">
+        <h3 class="font-bold text-navy dark:text-white mb-2"><span data-lang-block="am">የሶፋ እና የምንጣፍ ጽዳት በአዲስ አበባ አለ?</span><span data-lang-block="en">Do you offer sofa cleaning and carpet cleaning in Addis Ababa?</span></h3>
+        <p class="text-navy/70 dark:text-slate-300 text-sm"><span data-lang-block="am">አዎ። የሶፋ እና የምንጣፍ ጽዳት በአንድ ወንበር 350 ብር ነው — በቤትዎ ወይም በቢሮዎ እንመጣለን።</span><span data-lang-block="en">Yes — sofa cleaning and carpet cleaning is 350 ETB per seat, steam cleaned at your home or office without fabric damage.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICE AREAS SECTION (Local SEO, 2026-12-10) ================= -->
+<section id="service-areas" class="ms-sec py-16 md:py-24 bg-[#F4F8FC] dark:bg-slate-800/40 border-b border-navy/10">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+    <div class="inline-flex items-center gap-2 text-teal-dark font-bold text-xs tracking-wider uppercase mb-3 bg-teal/10 px-3 py-1 rounded-full">
+      <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+      <span data-lang-block="am">የአገልግሎት አካባቢዎች</span><span data-lang-block="en">SERVICE AREAS</span>
+    </div>
+    <h2 class="font-serif font-bold text-2xl sm:text-3xl text-navy dark:text-white leading-tight mb-4">
+      <span data-lang-block="am">በአያት፣ ሲኤምሲ፣ ሰሚት እና መገናኛ የጽዳት አገልግሎት</span>
+      <span data-lang-block="en">Cleaning services in Ayat, CMC, Summit, Megenagna &amp; across Addis Ababa</span>
+    </h2>
+    <p class="text-navy/70 dark:text-slate-300 text-sm max-w-2xl mx-auto mb-6">
+      <span data-lang-block="am">ሜሽ የጽዳት አገልግሎት በአያት አደባባይ የሚገኝ የጽዳት ኩባንያ ነው። ለቤት፣ ለቢሮ፣ ለሆቴል እና ለሬስቶራንት ጥልቅ ጽዳት፣ የሶፋ እና የምንጣፍ ጽዳት፣ የቢሮ ጽዳት እና የንግድ ጽዳት በአዲስ አበባ ውስጥ እናቀርባለን።</span>
+      <span data-lang-block="en">Meash Cleaning Solution is a cleaning company in Ayat, Addis Ababa. We provide deep cleaning, commercial cleaning, office cleaning, sofa cleaning and carpet cleaning for homes, offices, hotels and restaurants across Addis Ababa — call 0970075509 to book.</span>
+    </p>
+    <div class="flex flex-wrap justify-center gap-2 text-xs font-bold text-navy dark:text-white">
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Ayat አያት</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">CMC ሲኤምሲ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Summit ሰሚት</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Megenagna መገናኛ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Bole ቦሌ</span>
+      <span class="bg-white dark:bg-slate-900 border border-navy/10 rounded-full px-4 py-2">Addis Ababa አዲስ አበባ</span>
     </div>
   </div>
 </section>
