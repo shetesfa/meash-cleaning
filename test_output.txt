@@ -1,0 +1,439 @@
+
+   PASS  Tests\Unit\EthiopianCalendarServiceTest
+  ✓ ethiopian leap year detection                                        0.07s  
+  ✓ new year and pagume transitions around leap year                     0.01s  
+  ✓ gregorian leap year transition in february                           0.01s  
+  ✓ to gregorian conversion roundtrip                                    0.01s  
+  ✓ amharic formatting                                                   0.01s  
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true                                                    0.06s  
+
+   PASS  Tests\Feature\AuthTest
+  ✓ login works by email                                                 2.57s  
+  ✓ login works by phone                                                 0.01s  
+  ✓ login rejects bad password                                           0.01s  
+  ✓ login throttles after five failed attempts                           0.02s  
+
+   PASS  Tests\Feature\AuthorizationTest
+  ✓ cleaners cannot see other teams orders                               0.04s  
+  ✓ cleaners cannot see customers list                                   0.01s  
+  ✓ active users across all roles access authorized endpoints            0.05s  
+  ✓ inactive suspended users are rejected with 403                       0.02s  
+  ✓ role boundary isolation enforced                                     0.01s  
+
+   PASS  Tests\Feature\BoaAccountVisibilityTest
+  ✓ no boa number set hides the abyssinia line                           0.03s  
+  ✓ placeholder number is treated as unset                               0.01s  
+  ✓ real boa number is shown                                             0.01s  
+
+   PASS  Tests\Feature\ContactEmailTest
+  ✓ homepage shows the configured contact email                          0.01s  
+  ✓ homepage defaults to gmail when nothing is set                       0.01s  
+  ✓ public settings expose contact email                                 0.01s  
+  ✓ bot get email prefers contact email then company email               0.02s  
+
+   PASS  Tests\Feature\CustomerReviewAndRatingTest
+  ✓ public website review submission with high rating auto approves      0.27s  
+  ✓ public website review submission with low rating stays unapproved    0.25s  
+  ✓ public website review without phone is rejected                      0.25s  
+  ✓ telegram webhook rate order callback creates feedback                0.28s  
+  ✓ manual send review request from reception or owner                   0.25s  
+  ✓ order completion triggers review notification                        0.25s  
+
+   PASS  Tests\Feature\DeferredFontsCssTest
+  ✓ fonts css is deferred with preload onload                            0.02s  
+  ✓ fonts css stylesheet link exists only in noscript                    0.01s  
+  ✓ meash css stays render blocking                                      0.01s  
+  ✓ fonts css holds only font face rules with swap                       0.01s  
+  ✓ ethiopic font preload still present                                  0.01s  
+
+   PASS  Tests\Feature\DirectAssignmentTest
+  ✓ direct assign of teamless cleaner succeeds and creates solo team     0.28s  
+  ✓ direct assign of cleaner with team uses existing team                0.26s  
+  ✓ direct assign of non cleaner fails with clear message                0.25s  
+  ✓ team assignment still works                                          0.26s  
+
+   PASS  Tests\Feature\DirectMessageSendTest
+  ✓ send sms to phone only contact succeeds and is recorded              0.25s  
+  ✓ send sms to known customer records the customer id                   0.25s  
+  ✓ send telegram phone only falls back to sms and is recorded           0.24s  
+  ✓ send without phone or customer fails with clear message              0.25s  
+  ✓ send without message is rejected                                     0.25s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                        0.01s  
+
+   PASS  Tests\Feature\FinalBlockerRepairTest
+  ✓ offline sync concurrency lock never returns already processed and r… 0.02s  
+  ✓ failed first sync can retry successfully and cannot process twice    0.03s  
+  ✓ owner reception sales finance cleaner role sync matrix               0.06s  
+  ✓ clean demo data preserves legitimate organizations named cbe hyatt…  0.03s  
+  ✓ clean demo data works when demo user list is empty and no empty nes… 0.02s  
+  ✓ finance role cannot view staff and leader phone numbers in order sh… 0.03s  
+  ✓ notification anti idor and per user read state                       0.03s  
+  ✓ provision owner command enforces amha and strong password            0.02s  
+  ✓ offline sync prevents cross account uuid hijacking                   0.01s  
+  ✓ offline sync recovers safely from stale in progress records          0.02s  
+  ✓ atomic rollback on transaction failure prevents false completed ide… 0.02s  
+  ✓ clean demo data purges child records through provenance and parent…  0.05s  
+  ✓ order status conflict creation and idempotency are atomic            0.02s  
+  ✓ stale recovery atomic claim prevents simultaneous processing         0.01s  
+  ✓ genuine concurrent requests for same client uuid creates exactly on… 0.04s  
+  ✓ quarantine export and recovery strictly forbidden for non owner      0.01s  
+  ✓ quarantine export and recovery authorized for owner with audit trai… 0.02s  
+
+   PASS  Tests\Feature\FinalReleaseAuditTest
+  ✓ provision owner command creates amha and supports username login     0.02s  
+  ✓ telegram token is never returned in admin settings get or post       0.02s  
+  ✓ reception cannot access or change telegram bot credentials           0.01s  
+  ✓ role based read and write access across all roles                    0.05s  
+  ✓ sync batch strict positive authorization and price tampering preven… 0.04s  
+  ✓ miniapp replay and concurrency atomic protection                     0.68s  
+  ✓ clean demo data command purges all seeder sample entities and prese… 0.12s  
+
+   PASS  Tests\Feature\FullEndToEndSystemFlowTest
+  ✓ flow 1 orders from all four channels and auto sync to broadcast lis… 0.36s  
+  ✓ flow 2 cleaner payment reporting and approval workflow               0.27s  
+  ✓ flow 3 completed order 5 star review and feedback                    0.29s  
+  ✓ flow 4 official brochure and customizable settings live              0.28s  
+  ✓ flow 5 broadcast management telegram dispatch and iphone sms bridge  9.14s  
+
+   PASS  Tests\Feature\HomepageFreezeFixTest
+  ✓ qr images never have empty src                                       0.02s  
+  ✓ fade up has viewport safety net                                      0.02s  
+  ✓ slider match media is guarded                                        0.02s  
+  ✓ missing static files return 404 not homepage                         0.01s  
+  ✓ spa fallback still serves section urls                               0.02s  
+
+   PASS  Tests\Feature\HomepageFreezeObserverTest
+  ✓ only one mutation observer in the whole blade                        0.01s  
+  ✓ observer never watches document body or subtree                      0.01s  
+  ✓ observer watches only the modal elements                             0.01s  
+  ✓ apply only runs when modal state really changed                      0.01s  
+  ✓ apply is idempotent via set cls                                      0.01s  
+  ✓ reschedule backdrop notifies fab state explicitly                    0.01s  
+
+   PASS  Tests\Feature\HomepagePerformanceTest
+  ✓ homepage warm hit runs zero database queries                         0.02s  
+  ✓ homepage sets cache header and no session cookie                     0.02s  
+  ✓ no has table checks on the homepage path                             0.01s  
+  ✓ settings change invalidates the homepage cache                       0.02s  
+  ✓ service change invalidates the homepage cache                        0.02s  
+  ✓ photo change invalidates the homepage cache                          0.02s  
+  ✓ public api get sets no session cookie                                0.01s  
+  ✓ staff app still starts a session                                     0.03s  
+
+   PASS  Tests\Feature\ImageOptimizationTest
+  ✓ logo stays 640 for og image                                          0.01s  
+  ✓ gallery webp files are valid webp                                    0.01s  
+  ✓ largest flagged images are recompressed                              0.01s  
+  ✓ gallery webp total stays under budget                                0.01s  
+  ✓ recompressed images keep their dimensions                            0.01s  
+
+   PASS  Tests\Feature\LeakedBladeSyntaxTest
+  ✓ homepage renders no raw blade syntax                                 0.02s  
+  ✓ no blade file has a single brace comment                             0.01s  
+
+   PASS  Tests\Feature\LoyaltyBookingPlanTest
+  ✓ first time booking is a plain one time order                         0.02s  
+  ✓ m1 return within 1 month gets 50 percent off                         0.02s  
+  ✓ m2 return within 2 months gets 30 percent off                        0.03s  
+  ✓ m5 8 return within 5 to 8 months gets 15 percent off                 0.02s  
+  ✓ weekly still creates a recurring subscription                        0.02s  
+
+   PASS  Tests\Feature\MeashChannelAndPaymentTest
+  ✓ order filtering by channel source                                    0.02s  
+  ✓ payment methods normalization and order payment                      0.03s  
+  ✓ dashboard channel and payment breakdown                              0.03s  
+
+   PASS  Tests\Feature\MeashFinanceTest
+  ✓ payment updates order payment status automatically                   0.25s  
+  ✓ profit report calculates real net profit                             0.25s  
+
+   PASS  Tests\Feature\MeashOfflineSyncTest
+  ✓ offline sync batch creates order idempotently                        0.25s  
+  ✓ sync detects conflict when server version diverges                   0.26s  
+  ✓ sync ignores client forged prices and uses catalog prices            0.25s  
+  ✓ sync enforces unpaid status even if client claims paid               0.25s  
+  ✓ sync without token returns 401                                       0.24s  
+  ✓ sync prevents uuid hijacking across different users                  0.26s  
+
+   PASS  Tests\Feature\MeashOrderTest
+  ✓ multi item order calculates totals accurately                        0.27s  
+  ✓ cleaner can complete job and schedule followup                       0.25s  
+
+   PASS  Tests\Feature\MeashTelegramTest
+  ✓ telegram inline query generates rich cards                           0.25s  
+  ✓ telegram mini app booking creates central order                      1.89s  
+
+   PASS  Tests\Feature\OgMetaTest
+  ✓ open graph image is absolute with dimensions and twitter card        0.01s  
+
+   PASS  Tests\Feature\OrderSeenAcceptTest
+  ✓ owner can mark new order as seen                                     0.25s  
+  ✓ reception can mark new order as seen                                 0.35s  
+  ✓ seen fails when order is not new                                     0.26s  
+  ✓ owner can accept new order directly                                  0.25s  
+  ✓ owner can accept seen order                                          0.25s  
+  ✓ accept fails when order already assigned                             0.24s  
+  ✓ cleaner cannot mark seen or accept                                   0.25s  
+  ✓ accepted order shows confirmed state                                 0.26s  
+
+   PASS  Tests\Feature\OwnerCompleteOrderTest
+  ✓ owner can complete assigned order                                    0.26s  
+  ✓ owner can complete from on the way and cleaning                      0.27s  
+  ✓ completion creates review followup                                   0.26s  
+  ✓ complete fails when order is still new                               0.27s  
+  ✓ reception and cleaner cannot use owner complete endpoint             0.25s  
+  ✓ completed order shows completed state                                0.27s  
+
+   PASS  Tests\Feature\PaymentApprovalWorkflowTest
+  ✓ cleaner submitting cash payment sets pending approval and never dir… 0.03s  
+  ✓ cleaner submitting transfer payment sets pending approval with refe… 0.11s  
+  ✓ owner approves payment creates payment record and updates revenue    0.07s  
+  ✓ reception rejects pending payment                                    0.02s  
+  ✓ cleaner cannot approve payment or record direct payment              0.02s  
+  ✓ scenario a partial payment marks order as partially paid             0.03s  
+  ✓ scenario b multiple payments reaching total marks order as paid      0.05s  
+  ✓ scenario c rejected payment does not create revenue                  0.05s  
+  ✓ scenario d pending payment does not count as revenue                 0.04s  
+  ✓ scenario e duplicate approval does not create duplicate payment      0.04s  
+  ✓ scenario f consecutive approvals calculate correct final balance     0.05s  
+  ✓ scenario g sales and cleaners cannot approve payments                0.02s  
+  ✓ order refund records expense and adjusts status                      0.02s  
+  ✓ cleaner cannot submit payment for order assigned to another team     0.02s  
+
+   PASS  Tests\Feature\PhoneOrderAndFilterTest
+  ✓ phone order creation auto creates customer and links appointment     0.04s  
+  ✓ phone order reuses existing customer by phone                        0.03s  
+  ✓ order index filters by team and status aliases                       0.03s  
+  ✓ order index supports large pagination and all flag                   0.01s  
+  ✓ order update accepts team id and status                              0.02s  
+
+   PASS  Tests\Feature\PhotoAltTextTest
+  ✓ gallery thumbnails and steps have caption alts                       0.25s  
+
+   PASS  Tests\Feature\PhotoManagementTest
+  ✓ logo row exists and seeder still seeds 37 photos                     0.24s  
+  ✓ logo migration up is idempotent                                      0.26s  
+  ✓ updating a photo propagates to all rows with the same url            0.25s  
+  ✓ caption only update does not touch sibling rows                      0.24s  
+  ✓ pair fields store update and validate                                0.26s  
+  ✓ deleting only ai rows keeps real photos and removes ai photos        0.26s  
+  ✓ section with zero added rows shows no fallback photos                0.26s  
+  ✓ homepage with only db rows shows db photos not fallbacks             0.26s  
+  ✓ feature strip with one row renders without error                     0.26s  
+  ✓ add all publishes every not added photo                              0.27s  
+  ✓ add all button arm state survives rerender and lasts 60s             0.24s  
+  ✓ logo still falls back to logo file                                   0.25s  
+
+   PASS  Tests\Feature\PhotoShapesTest
+  ✓ portraits keep their top and cards keep one height                   0.27s  
+
+   FAIL  Tests\Feature\PriceHoursGalleryTest
+  ⨯ starting price line removed from homepage                            0.02s  
+  ⨯ starting price line removed from blade source                        0.01s  
+  ✓ working hours defaults are 24 7                                      0.01s  
+  ✓ hours seeder rewrites only old mon sat values                        0.01s  
+  ✓ hours seeder leaves a custom admin value alone                       0.01s  
+  ✓ hours seeder rewrites spaced mon sat value                           0.01s  
+  ✓ homepage shows 24 7 hours and no mon sat                             0.01s  
+  ✓ gallery is a horizontal scroll strip                                 0.01s  
+  ✓ homepage renders gallery strip with all photos                       0.25s  
+
+   PASS  Tests\Feature\ProductionHardeningSecurityTest
+  ✓ public settings never exposes bot token or secrets                   0.02s  
+  ✓ unauthorized role cannot update order status                         0.02s  
+  ✓ cleaner cannot submit payment for unassigned team order              0.01s  
+  ✓ sales role cannot submit or approve payments                         0.04s  
+  ✓ finance role can approve and record payments and view profit report  0.05s  
+  ✓ telegram init data with expired auth date is rejected                0.01s  
+  ✓ telegram webhook clears dedup cache on processing failure            0.01s  
+  ✓ hsts sent on https in production                                     0.01s  
+  ✓ hsts not sent on plain http even in production                       0.01s  
+  ✓ hsts not sent on https outside production                            0.01s  
+  ✓ trusted proxy https forwarding                                       0.01s  
+  ✓ x xss protection header is removed                                   0.01s  
+
+   PASS  Tests\Feature\RealDashboardMetricsAndActionsTest
+  ✓ owner dashboard returns real satisfaction metrics and time series    0.17s  
+  ✓ finance profit report returns daily and monthly time series          0.03s  
+  ✓ cleaner my jobs returns real team stats and persists checklist       0.03s  
+  ✓ reception and owner can create draft order and reassign team         0.04s  
+  ✓ subscription creation with inline customer and mrr calculation       0.03s  
+
+   PASS  Tests\Feature\RealDataEndToEndTest
+  ✓ website booking with real data                                       0.26s  
+  ✓ telegram mini app booking with real data                             0.27s  
+  ✓ telegram bot webhook booking flow                                    0.28s  
+  ✓ orders immediately visible to admin and reception                    0.26s  
+  ✓ website order is visible and reconciles through payment              0.32s  
+  ✓ telegram bot interactive chat wizard booking flow                    0.28s  
+
+   PASS  Tests\Feature\ReceptionDashboardTest
+  ✓ reception dashboard loads                                            0.26s  
+  ✓ owner can load reception dashboard                                   0.25s  
+
+   PASS  Tests\Feature\RedesignTest
+  ✓ r1 light is default theme                                            0.02s  
+  ✓ r1 section rhythm and spacing                                        0.01s  
+  ✓ r2 phone first hero                                                  0.01s  
+  ✓ r3 trust bar only verified claims                                    0.01s  
+  ✓ r3 clearing trust setting hides claim                                0.01s  
+  ✓ r4 why meash merged                                                  0.01s  
+  ✓ r4 services tabs                                                     0.02s  
+  ✓ r5 one floating button and sticky bar                                0.01s  
+  ✓ r6 before after block only with complete pair                        0.02s  
+  ✓ gallery side scrolling strip and phone gap fix                       0.25s  
+  ✓ r7 booking form on phones                                            0.02s  
+  ✓ r8 css animations and tap targets                                    0.06s  
+
+   PASS  Tests\Feature\RenderRemovalTest
+  ✓ render files are gone                                                0.01s  
+  ✓ no onrender or tidb references remain in the repo                    0.07s  
+  ✓ up is a light health check                                           0.01s  
+  ✓ webhook url defaults to the app url                                  0.01s  
+  ✓ mini app points at the real domain                                   0.01s  
+  ✓ readme documents keeping the site awake                              0.01s  
+
+   PASS  Tests\Feature\ResponsiveImagesTest
+  ✓ homepage uses webp picture with dimensions                           0.25s  
+
+   PASS  Tests\Feature\ReviewsLinksVisibilityTest
+  ✓ zero approved reviews returns empty list                             0.01s  
+  ✓ one approved review returns one item                                 0.01s  
+  ✓ homepage has three reviews links wired to the hide logic             0.01s  
+
+   PASS  Tests\Feature\RouteIntegrityTest
+  ✓ all api routes point to valid controller methods                     0.01s  
+
+   PASS  Tests\Feature\SecurityAuditTest
+  ✓ suspended user cannot access api with existing token                 0.01s  
+  ✓ unauthenticated requests are rejected                                0.01s  
+  ✓ cleaners cannot access restricted endpoints                          0.01s  
+  ✓ cleaner cross team access is rejected                                0.02s  
+  ✓ server side order price recalculation                                0.02s  
+  ✓ public tracking privacy and token protection                         0.03s  
+  ✓ public rescheduling requires signed token                            0.02s  
+  ✓ token revocation on logout and password change                       0.04s  
+  ✓ production api sanitizes errors                                      0.01s  
+
+   PASS  Tests\Feature\ServicePhotoColumnTest
+  ✓ services all returns photo url for service with service photo row    0.25s  
+  ✓ services all returns null not fallback for service without photo ro… 0.26s  
+  ✓ services all ignores not added service photo rows                    0.25s  
+
+   PASS  Tests\Feature\SmallDesignBugsTest
+  ✓ hero price card does not cover slider controls                       0.01s  
+  ✓ trust discount icon is in the sprite                                 0.01s  
+  ✓ every static public icon is in the sprite                            0.01s  
+  ✓ hours title wraps fully on desktop                                   0.01s  
+  ✓ mobile page has bottom padding for the sticky bar                    0.01s  
+
+   PASS  Tests\Feature\SpeedOptimizationsTest
+  ✓ q1 qr is lazy and font preloaded                                     0.01s  
+  ✓ q2 public page uses sprite and app keeps full lucide                 0.02s  
+  ✓ q3 sw precache is lean and version bumped                            0.01s  
+  ✓ q4 assets are filemtime versioned and page is public cached          0.02s  
+  ✓ q6 security headers come from middleware only                        0.01s  
+  ✓ q7 no tiny text on public page                                       0.02s  
+  ✓ q8 tap targets and floating buttons                                  0.01s  
+  ✓ q9 form autofill labels and 16px inputs                              0.01s  
+
+   PASS  Tests\Feature\StaffAccessTest
+  ✓ homepage keeps one quiet staff link                                  0.01s  
+  ✓ app route and login route are throttled                              0.01s  
+  ✓ failed login is written to the audit log                             0.01s  
+  ✓ failed login for unknown user is also logged                         0.01s  
+  ✓ successful login is not logged as a failure                          0.01s  
+
+   PASS  Tests\Feature\StaffPasswordResetTest
+  ✓ owner can reset staff password                                       0.25s  
+  ✓ staff can log in with the new password                               0.25s  
+  ✓ short or mismatched password is rejected                             0.25s  
+  ✓ non owner cannot reset passwords                                     0.25s  
+  ✓ owner password cannot be reset from this control                     0.24s  
+
+   PASS  Tests\Feature\StaticAssetCacheTest
+  ✓ fonts get one year immutable                                         0.01s  
+  ✓ css js get thirty days without immutable                             0.01s  
+  ✓ images get thirty days                                               0.01s  
+  ✓ service worker is never long cached                                  0.01s  
+  ✓ manifest gets seven days                                             0.01s  
+  ✓ cache rules are guarded by ifmodule                                  0.01s  
+  ✓ every font filename is content hashed                                0.01s  
+  ✓ homepage css links stay filemtime versioned                          0.01s  
+
+   PASS  Tests\Feature\SyncTest
+  ✓ batch sync returns errors for failed items                           0.02s  
+
+   PASS  Tests\Feature\TailwindCssCoverageTest
+  ✓ button blue background is in the built css                           0.01s  
+  ✓ every arbitrary background color in the blade is built               0.01s  
+  ✓ previously missing classes are built                                 0.01s  
+
+   PASS  Tests\Feature\TelegramBroadcastImportTest
+  ✓ csv text lines import successfully                                   0.25s  
+  ✓ malformed json is rejected                                           0.24s  
+
+   PASS  Tests\Feature\TelegramOptimizationAndChapaRemovalTest
+  ✓ chapa is rejected in order payment and website booking               0.02s  
+  ✓ telegram webhook deduplication via cache                             2.02s  
+  ✓ sms service handles gateway outage safely without throwing           0.02s  
+  ✓ telegram broadcast chunks and dispatches cleanly                     0.27s  
+
+   PASS  Tests\Feature\TelegramSecurityAndInitDataTest
+  ✓ telegram init data verification algorithm                            0.01s  
+  ✓ set webhook requires sanctum auth and role                           0.45s  
+  ✓ miniapp booking verifies init data and sets trusted user id          0.50s  
+
+   PASS  Tests\Feature\TelegramWebhookTest
+  ✓ telegram webhook returns 401 when secret is missing                  0.01s  
+  ✓ telegram webhook returns 401 when secret is wrong                    0.01s  
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Feature\PriceHoursGalleryTest > starting price line removed…   
+  Expected: <!DOCTYPE html>\n
+  <html lang="am" data-lang="am" class="dark">\n
+  <head>\n
+  ... (5164 more lines)
+
+  Not to contain: ETB/sqm
+
+  at tests/Feature/PriceHoursGalleryTest.php:28
+     24▕     {
+     25▕         $res = $this->get('/');
+     26▕         $res->assertStatus(200);
+     27▕         $res->assertDontSee('ጀምሮ');
+  ➜  28▕         $res->assertDontSee('ETB/sqm');
+     29▕         // Free inspection stays on the card.
+     30▕         $res->assertSee('Free inspection');
+     31▕         $res->assertSee('ነፃ የቦታ ምልከታ');
+     32▕     }
+
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Feature\PriceHoursGalleryTest > starting price line removed…   
+  Expected: <!DOCTYPE html>\n
+  @php\n
+    $activeServices = collect();\n
+  ... (5880 more lines)
+
+  Not to contain: ETB/sqm
+
+  at tests/Feature/PriceHoursGalleryTest.php:38
+     34▕     public function test_starting_price_line_removed_from_blade_source(): void
+     35▕     {
+     36▕         $blade = (string) file_get_contents(resource_path('views/website.blade.php'));
+     37▕         $this->assertStringNotContainsString('ካሬ ሜትር ጀምሮ', $blade);
+  ➜  38▕         $this->assertStringNotContainsString('ETB/sqm', $blade);
+     39▕     }
+     40▕ 
+     41▕     // 2. Working hours are 24/7.
+     42▕     public function test_working_hours_defaults_are_24_7(): void
+
+  1   tests/Feature/PriceHoursGalleryTest.php:38
+
+
+  Tests:    2 failed, 279 passed (1665 assertions)
+  Duration: 42.16s
+
